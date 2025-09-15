@@ -1,102 +1,103 @@
-import Image from "next/image";
-
-export default function Home() {
+export default function HomePage() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+    <div className="min-h-screen bg-black text-white font-sans">
+      {/* Header */}
+      <header className="bg-[#1F2937] shadow-lg border-b border-[#00FFFF]">
+        <div className="max-w-6xl mx-auto flex justify-between items-center p-6">
+          <h1 className="text-2xl md:text-3xl font-extrabold tracking-widest text-[#00FFFF]">
+            PAIB – Pakistan Artificial Intelligence Bureau
+          </h1>
+          <nav className="space-x-6 font-medium">
+            <a href="#about" className="hover:text-[#00FFFF] transition">About</a>
+            <a href="#programs" className="hover:text-[#00FFFF] transition">Programs</a>
+            <a href="#team" className="hover:text-[#00FFFF] transition">Team</a>
+            <a href="#contact" className="hover:text-[#00FFFF] transition">Contact</a>
+          </nav>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
+      </header>
+
+      {/* Hero Section */}
+      <section className="text-center py-24 bg-gradient-to-r from-black via-[#1F2937] to-black">
+        <h2 className="text-5xl md:text-6xl font-extrabold mb-6 tracking-wider text-[#00FFFF] drop-shadow-lg">
+          Pakistan Artificial Intelligence Bureau (PAIB)
+        </h2>
+        <p className="text-lg max-w-2xl mx-auto mb-8 text-gray-300">
+          Shaping the future with AI, Robotics, and Innovation — powered by Pakistan’s brightest minds.
+        </p>
         <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
+          href="#programs"
+          className="bg-[#00FFFF] text-black px-8 py-4 rounded-full font-bold shadow-lg hover:scale-105 transform transition"
         >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
+          Explore Programs
         </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
+      </section>
+
+      {/* About Section */}
+      <section id="about" className="max-w-5xl mx-auto py-20 px-6">
+        <h3 className="text-4xl font-bold text-[#00FFFF] mb-6 text-center">About Us</h3>
+        <p className="text-lg text-gray-300 leading-relaxed text-center">
+          The <span className="text-[#00FFFF] font-semibold">Pakistan Artificial Intelligence Bureau (PAIB)</span> 
+          is a futuristic learning and research platform designed to equip the new generation 
+          with cutting-edge skills in Artificial Intelligence, Machine Learning, and Robotics. 
+          Our mission is to integrate innovation with technology for a smarter tomorrow.
+        </p>
+      </section>
+
+      {/* Programs Section */}
+      <section id="programs" className="bg-[#111827] py-20 px-6">
+        <h3 className="text-4xl font-bold text-[#00FFFF] mb-12 text-center">Our Programs</h3>
+        <div className="grid md:grid-cols-3 gap-10 max-w-6xl mx-auto">
+          <div className="bg-[#1F2937] p-8 rounded-2xl shadow-lg text-center border-t-4 border-[#00FFFF] hover:shadow-2xl hover:scale-105 transition">
+            <h4 className="text-2xl font-semibold mb-3 text-[#00FFFF]">AI Basics</h4>
+            <p className="text-gray-400">
+              Learn the core foundations of AI and how intelligent systems are built.
+            </p>
+          </div>
+          <div className="bg-[#1F2937] p-8 rounded-2xl shadow-lg text-center border-t-4 border-[#00FFFF] hover:shadow-2xl hover:scale-105 transition">
+            <h4 className="text-2xl font-semibold mb-3 text-[#00FFFF]">Advanced Robotics</h4>
+            <p className="text-gray-400">
+              Dive into robotics, automation, and deep learning technologies.
+            </p>
+          </div>
+          <div className="bg-[#1F2937] p-8 rounded-2xl shadow-lg text-center border-t-4 border-[#00FFFF] hover:shadow-2xl hover:scale-105 transition">
+            <h4 className="text-2xl font-semibold mb-3 text-[#00FFFF]">AI Projects</h4>
+            <p className="text-gray-400">
+              Work on futuristic projects that integrate AI with real-world innovation.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Team Section */}
+      <section id="team" className="max-w-6xl mx-auto py-20 px-6">
+        <h3 className="text-4xl font-bold text-[#00FFFF] mb-12 text-center">Our Leadership</h3>
+        <div className="grid md:grid-cols-2 gap-10">
+          <div className="bg-[#1F2937] p-8 rounded-2xl shadow-xl text-center border-b-4 border-[#00FFFF] hover:scale-105 transition">
+            <h4 className="text-2xl font-semibold text-[#00FFFF]">Mian Asif Langrah</h4>
+            <p className="text-gray-400 mt-2">Incharge</p>
+          </div>
+          <div className="bg-[#1F2937] p-8 rounded-2xl shadow-xl text-center border-b-4 border-[#00FFFF] hover:scale-105 transition">
+            <h4 className="text-2xl font-semibold text-[#00FFFF]">Tariq Paroya</h4>
+            <p className="text-gray-400 mt-2">Director</p>
+          </div>
+        </div>
+      </section>
+
+      {/* Contact Section */}
+      <section id="contact" className="bg-[#1F2937] text-white py-20 px-6 border-t border-[#00FFFF]">
+        <h3 className="text-4xl font-bold mb-6 text-center text-[#00FFFF]">Contact Us</h3>
+        <p className="text-center text-lg mb-6 text-gray-300">
+          Have questions? Get in touch with us today.
+        </p>
+        <div className="text-center space-y-2">
+          <p>Email: <a href="mailto:mantech.org@gmail.com" className="underline text-[#00FFFF]">mantech.org@gmail.com</a></p>
+          <p>Phone: <span className="font-semibold text-[#00FFFF]">0333-7414152</span></p>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-black text-gray-400 text-center py-6 border-t border-[#00FFFF]">
+        <p>© 2025 Pakistan Artificial Intelligence Bureau (PAIB). All rights reserved.</p>
       </footer>
     </div>
   );
